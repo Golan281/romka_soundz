@@ -21,7 +21,16 @@ npm ci
 REACT_APP_API_KEY=dummy npm start      # http://localhost:3000
 ```
 
-The About and Music pages work. The blog, signup and admin login need a Firebase project of your own: set its ID in `src/config/fbaseCtrl.js` and the `REACT_APP_*` variables used there.
+The site runs without Firebase, but its original project has been deleted, so the parts that depend on it no longer work:
+
+| Page | Without Firebase |
+| --- | --- |
+| Home, About, Music | Work normally |
+| Blog | Opens, but shows no posts |
+| Subscribe | The form opens, but nothing is saved or emailed |
+| Admin | The login button shows, but sign-in fails |
+
+To bring them back, create your own Firebase project, then set its ID in `src/config/fbaseCtrl.js` and the `REACT_APP_*` variables used there.
 
 ## How it works
 
