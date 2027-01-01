@@ -31,7 +31,7 @@ The About and Music pages work. The blog, signup and admin login need a Firebase
 
 ## History
 
-Site designed and hand-coded from February to June 2022, adjusted after feedback, and deployed to Netlify and later Hostinger. Retired in 2027, when this README and the screenshots were added and the photo metadata was removed, with AI assistance. The application code is unchanged since 2022.
+Site designed and hand-coded from February to June 2022, adjusted after feedback, and deployed to Netlify and later Hostinger. Retired in 2027, when this README and the screenshots were added and the photo metadata was removed, with AI assistance. Two leftover config files were also removed; the application logic is unchanged since 2022.
 
 ## What I'd do differently today
 

@@ -1,4 +1,3 @@
-// import env from "react-dotenv";
 import { initializeApp } from "firebase/app";
 import { getFirestore, collection, query, where, getDocs, addDoc,  } from "firebase/firestore";
 
