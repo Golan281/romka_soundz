@@ -21,6 +21,8 @@ npm ci
 REACT_APP_API_KEY=dummy npm start      # http://localhost:3000
 ```
 
+In Windows PowerShell, start it with `$env:REACT_APP_API_KEY="dummy"; npm start` instead. The key can be any text, but without one Firebase stops the app and every page is blank.
+
 The site runs without Firebase, but its original project has been deleted, so the parts that depend on it no longer work:
 
 | Page | Without Firebase |
@@ -40,7 +42,7 @@ To bring them back, create your own Firebase project, then set its ID in `src/co
 
 ## History
 
-Site designed and hand-coded from February to June 2022, adjusted after feedback, and deployed to Netlify and later Hostinger. Retired in 2027, when this README and the screenshots were added and the photo metadata was removed, with AI assistance. Two leftover config files were also removed; the application logic is unchanged since 2022.
+Site designed and hand-coded from February to June 2022, adjusted after feedback, and deployed to Netlify and later Hostinger. Retired in 2027, when this README and the screenshots were added and the photo metadata was removed, with AI assistance. Two leftover config files were also removed and the lockfile was refreshed; the application logic is unchanged since 2022.
 
 ## What I'd do differently today
 
