@@ -1,6 +1,6 @@
 # A promotional website for the coolest DJ in Tel aviv
 
-> deployed at: https://romkasoundz.com/
+> Client project, 2022. No longer live.
 # Powered by: 
 - React.js 
 - Firebase (blog management)
