@@ -40,7 +40,12 @@ Site designed and hand-coded from February to June 2022, adjusted after feedback
 - Write tests from the start. The signup accepts people who haven't ticked the consent box, and one test would have caught it.
 - Keep configuration in environment variables from the first commit, because git history is permanent.
 - Pre-render the pages or use server-side rendering (SSR), to support SEO and link previews.
+- Name the icon links in the footer, so screen readers can announce them.
 - Work in small pull requests that explain why, with the build and tests running on each one.
+
+## Where I am now
+
+Here, any Google account could open the admin form. In a more recent client project, [liansofer.online](https://liansofer.online), the client edits through a git-backed CMS secured with multi-factor authentication. You can see that project and my other recent work at [golan.fm](https://golan.fm).
 
 ## Content rights
 
